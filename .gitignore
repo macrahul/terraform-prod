@@ -1,72 +1,37 @@
 # =====================
-# Python
+# Terraform (IMPORTANT)
 # =====================
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-*.egg-info/
-.eggs/
-.env
-.venv/
-venv/
-ENV/
-env/
+.terraform/
+.terraform.lock.hcl
 
-# =====================
-# Logs & runtime
-# =====================
-*.log
-logs/
-tmp/
-*.pid
+# State files (NEVER COMMIT)
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
 
-# =====================
-# OS files
-# =====================
-.DS_Store
-Thumbs.db
-desktop.ini
+# Crash logs
+crash.log
+crash.*.log
 
-# =====================
-# IDE / Editor
-# =====================
-.vscode/
-.idea/
-*.iml
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
 
-# =====================
-# Jupyter / Experiments
-# =====================
-.ipynb_checkpoints/
+# CLI config
+.terraformrc
+terraform.rc
 
-# =====================
-# Docker
-# =====================
-*.tar
-*.gz
+# Windows terraform binaries
+terraform-provider-aws_*.exe
+terraform-provider-random_*.exe
 
-# =====================
-# Model / Vector files
-# =====================
-*.faiss
-*.index
-*.meta
-data/
-models/
+# Generated provider folders
+.terraform/providers/
 
-# =====================
-# Secrets (VERY IMPORTANT)
-# =====================
+# SSH keys (CRITICAL)
 *.pem
-*.key
-*.crt
-*.secret
-*.json
-
-# =====================
-# Coverage / Test
-# =====================
-.coverage
-htmlcov/
-.pytest_cache/
+*.ppk
+id_rsa*
